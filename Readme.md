@@ -15,7 +15,7 @@
 ## Технологии
 
 - C# и Windows Forms
-- .NET 8
+- .NET 10
 - PostgreSQL
 - Npgsql
 
